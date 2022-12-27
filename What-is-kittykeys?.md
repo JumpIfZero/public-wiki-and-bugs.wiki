@@ -33,4 +33,4 @@ Miscellaneous features:
 - Permanent special attack bar
 
 ![Kittykeys settings](https://i.imgur.com/JDt1pTs.png)
-![Kittykeys editor](https://imgur.com/zRNzIa9)
+<br>Kittykeys editor - https://imgur.com/zRNzIa9
