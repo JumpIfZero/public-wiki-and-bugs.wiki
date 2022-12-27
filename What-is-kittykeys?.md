@@ -1,5 +1,7 @@
 Kittykeys is programmable, fully customizable plugin that implements event-driven architecture. A producer creates an event that is caused by change or update, that triggers routing which finally leads to consumer to take action. This means that you can run set of commands when you press a hotkey or automate it to happen when something happens in-game.
 
+Wiki for this plugin is not complete, the plugin help tabs and discord will always have up-to-date information.
+
 Producer
 -> routing
 -> consumer
@@ -31,3 +33,4 @@ Miscellaneous features:
 - Permanent special attack bar
 
 ![Kittykeys settings](https://i.imgur.com/JDt1pTs.png)
+![Kittykeys editor](https://imgur.com/zRNzIa9)
