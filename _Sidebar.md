@@ -1,2 +1,2 @@
-- https://github.com/JumpIfZero/wiki/wiki/What-is-kittykeys%3F
-    - https://github.com/JumpIfZero/wiki/wiki/Triggers
+- [Kittykeys](https://github.com/JumpIfZero/wiki/wiki/What-is-kittykeys%3F)
+    - [Triggers](https://github.com/JumpIfZero/wiki/wiki/Triggers)
