@@ -25,3 +25,4 @@
         - [TICK](https://github.com/JumpIfZero/public-wiki-and-bugs/wiki/Triggers#tick)
         - [WIDGET_SPAWN](https://github.com/JumpIfZero/public-wiki-and-bugs/wiki/Triggers#widget_spawn)
         - [XP_DROP](https://github.com/JumpIfZero/public-wiki-and-bugs/wiki/Triggers#xp_drop)
+    - [Commands](https://github.com/JumpIfZero/wiki/wiki/Commands)
