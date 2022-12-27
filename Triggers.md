@@ -1,6 +1,6 @@
 Triggers are the heart of automatic scripts, where you want something to happen automatically after something happens (event) in-game.<br>Kittykeys version 1.0.3 supports following triggers:
 <br>
-## ANIMATION_SELF animationID 
+## ANIMATION_SELF
 ANIMATION_SELF animationID - When animation starts on your own player, this trigger is hit. Example usage `ANIMATION_SELF 830` - this is hit when you dig with spade. You can get this ID by using kittykeys > settings > print events to chat, or using dev tools > player or NPCs and getting the animation ID from it. In dev tools A is for Animation.
 
 Example:<br>https://imgur.com/fiC1nS2
