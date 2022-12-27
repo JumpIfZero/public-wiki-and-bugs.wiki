@@ -1,2 +1,3 @@
 - [Kittykeys](https://github.com/JumpIfZero/wiki/wiki/What-is-kittykeys%3F)
     - [Triggers](https://github.com/JumpIfZero/wiki/wiki/Triggers)
+        - [ANIMATION_SELF](https://github.com/JumpIfZero/public-wiki-and-bugs/wiki/Triggers#animation_self)
