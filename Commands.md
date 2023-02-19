@@ -190,7 +190,8 @@ ITEM_OBJECT Cannonball Dwarf_multicannon
 ITEM_OBJECT 1778 Dwarf_multicannon
 ```
 
-### Demo: 
+### Demo:
+
 ![](https://i.imgur.com/HOo155S.gif)
 
 ----
