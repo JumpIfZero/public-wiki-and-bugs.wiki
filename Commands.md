@@ -49,7 +49,7 @@ CONSUME 6685
 ----
 
 ## CONSUME_ALL
-_Clicks once on each occurence of the inventory item(s)._
+_Clicks once on each occurrence of the inventory item(s)._
 
 ### Syntax: 
 ```jsonc 
@@ -99,7 +99,7 @@ EMOTE Skill_Cape
 ```jsonc
 // BAD: One command won't perform multiple emotes
 EMOTE Dance,Bow
-// GOOD: Use separate commands to perfom a sequence of emotes
+// GOOD: Use separate commands to perform a sequence of emotes
 EMOTE Dance
 EMOTE Bow
 ```
@@ -178,7 +178,7 @@ ITEM_OBJECT 1778 26711
 ```
 
 ### Notes: 
-- Because `Game_Object_ID` requires an integerID, it is recommended to use the item's integer ID for this command as well. 
+- Because `Game_Object_ID` requires an integer ID, it is recommended to use the item's integer ID for this command as well. 
 ```jsonc
 // GOOD: Both parameters are integer IDs (recommended)
 ITEM_OBJECT 1778 26711
@@ -217,8 +217,8 @@ MOVE 0 -9
 ```
 
 ### Notes:
-- **`MOVE`** is best used over short distances, such as to step away from an area-of-effect (AOE) atack. For longer distances, consider using the **[SCENE_WALK](#SCENE_WALK)** command.
-- The player's current position is treated as (0,0) on an invisible grid of world tiles. All movements are specified as _n_ tiles away from wherver the player is already standing on the X and Y axes. 
+- **`MOVE`** is best used over short distances, such as to step away from an area-of-effect (AOE) attack. For longer distances, consider using the **[SCENE_WALK](#SCENE_WALK)** command.
+- The player's current position is treated as (0,0) on an invisible grid of world tiles. All movements are specified as _n_ tiles away from wherever the player is already standing on the X and Y axes. 
   - Positive X is Right. Negative X is Left.
   - Negative Y is Down. Positive Y is Up.
   - An X or Y value of 0 means "do not move" (left/right or up/down)
@@ -286,19 +286,19 @@ PROTECT_FROM_MELEE
 ----
 
 ## SLEEP
-_Pauses the script for the given number of miliseconds, or for a random amount of time within the given range._
+_Pauses the script for the given number of milliseconds, or for a random amount of time within the given range._
 
 ### Syntax:
 ```jsonc
-SLEEP [Miliseconds|minMS] [maxMS]
+SLEEP [Milliseconds|minMS] [maxMS]
 ```
-- **`Miliseconds`** : If only a single parameter is supplied, the exact number of miliseconds to wait before continuing.
-- **`minMS`** : When two values are supplied to the sleep command, this is the minumum number of miliseconds that the script will pause before continuing.
-- **`maxMS`** : When two values are supplied to the sleep command, this is the maximum number of miliseconds that the script will pause before continuing.
+- **`Milliseconds`** : If only a single parameter is supplied, the exact number of milliseconds to wait before continuing.
+- **`minMS`** : When two values are supplied to the sleep command, this is the minimum number of milliseconds that the script will pause before continuing.
+- **`maxMS`** : When two values are supplied to the sleep command, this is the maximum number of milliseconds that the script will pause before continuing.
 
 ### Examples:
 ```jsonc
-// Wait exactly 750 miliseconds every time
+// Wait exactly 750 milliseconds every time
 SLEEP 750
 // Wait for some time between half a second and 1.5 seconds
 SLEEP 500 1500
@@ -375,7 +375,7 @@ _High Level Alchemy._
 ----
 
 ## TARGET
-_Clicks or iteracts with the player's current target._ 
+_Clicks or interacts with the player's current target._ 
 
 ### Syntax:
 ```jsonc
